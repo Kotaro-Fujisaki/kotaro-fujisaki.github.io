@@ -15,3 +15,5 @@ My research themes include: <br>
 (A) Production in developing countries; <br>
 (B) Human capital accumulation in developing countries; <br>
 (C) Interactions between norms and policies.
+
+From September to November 2026, I was visiting the Stockholm School of Economics and Stockholm University.
