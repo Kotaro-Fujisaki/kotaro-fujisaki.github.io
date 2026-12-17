@@ -29,7 +29,7 @@ author_profile: false
 # Working Paper
 
 ### <a href="https://kotaro-fujisaki.github.io/files/PfCEG_20260103.pdf" target="_blank" rel="noopener">Policy for Closing Education Gaps across Gender and Culture: Tuition-Free Education or School Construction?</a>
-<p><a href="https://www.iser.osaka-u.ac.jp/en/events/moriguchi/past-winners" target="_blank" rel="noopener">Moriguchi Prize Runner-up</a>, 2025; <a href="https://www.rieb.kobe-u.ac.jp/edu-society/kanematsu_prize/prize_thesis.html" target="_blank" rel="noopener">Kanematsu Prize</a>, 2025</p>
+<p><em>R&amp;R at Economic Development and Cultural Change</em>; <a href="https://www.iser.osaka-u.ac.jp/en/events/moriguchi/past-winners" target="_blank" rel="noopener">Moriguchi Prize Runner-up</a>, 2025; <a href="https://www.rieb.kobe-u.ac.jp/edu-society/kanematsu_prize/prize_thesis.html" target="_blank" rel="noopener">Kanematsu Prize</a>, 2025</p>
 {: .coauthors}
 
 <details class="abstract">
